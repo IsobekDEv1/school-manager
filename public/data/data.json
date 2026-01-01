@@ -1,0 +1,106 @@
+{
+  "teachers": [
+    {
+      "id": 1,
+      "first_name": "Ali",
+      "last_name": "Aliyev",
+      "age": 45,
+      "subject": "Mathematics",
+      "class": "9th Grade",
+      "telegram_username": "@ali_math",
+      "telegram_id": 100000001
+    },
+    {
+      "id": 2,
+      "first_name": "Zaynab",
+      "last_name": "Hasanova",
+      "age": 38,
+      "subject": "Physics",
+      "class": "10th Grade",
+      "telegram_username": "@zaynab_physics",
+      "telegram_id": 100000002
+    },
+    {
+      "id": 3,
+      "first_name": "Jamshid",
+      "last_name": "Karimov",
+      "age": 36,
+      "subject": "Computer Science",
+      "class": "11th Grade",
+      "telegram_username": "@jamshid_cs",
+      "telegram_id": 100000003
+    },
+    {
+      "id": 4,
+      "first_name": "Nilufar",
+      "last_name": "Rahimova",
+      "age": 39,
+      "subject": "English Language",
+      "class": "8th Grade",
+      "telegram_username": "@nilufar_english",
+      "telegram_id": 100000004
+    },
+    {
+      "id": 5,
+      "first_name": "Ravshan",
+      "last_name": "Tursunov",
+      "age": 49,
+      "subject": "Chemistry",
+      "class": "10th Grade",
+      "telegram_username": "@ravshan_chem",
+      "telegram_id": 100000005
+    },
+    {
+      "id": 6,
+      "first_name": "Madina",
+      "last_name": "Sodiqova",
+      "age": 34,
+      "subject": "Biology",
+      "class": "9th Grade",
+      "telegram_username": "@madina_bio",
+      "telegram_id": 100000006
+    },
+    {
+      "id": 7,
+      "first_name": "Bekzod",
+      "last_name": "Yusupov",
+      "age": 54,
+      "subject": "History",
+      "class": "7th Grade",
+      "telegram_username": "@bekzod_history",
+      "telegram_id": 100000007
+    },
+    {
+      "id": 8,
+      "first_name": "Dilobar",
+      "last_name": "Qodirova",
+      "age": 41,
+      "subject": "Geography",
+      "class": "8th Grade",
+      "telegram_username": "@dilobar_geo",
+      "telegram_id": 100000008
+    },
+    {
+      "id": 9,
+      "first_name": "Sherzod",
+      "last_name": "Rustamov",
+      "age": 43,
+      "subject": "Physical Education",
+      "class": "All Grades",
+      "telegram_username": "@sherzod_sport",
+      "telegram_id": 100000009
+    },
+    {
+      "id": 10,
+      "first_name": "Sevara",
+      "last_name": "Abdullaeva",
+      "age": 37,
+      "subject": "Art",
+      "class": "6th Grade",
+      "telegram_username": "@sevara_art",
+      "telegram_id": 100000010
+    }
+  ],
+  "count": 10,
+  "timestamp": "2024-01-15T12:00:00Z"
+}
